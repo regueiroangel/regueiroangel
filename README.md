@@ -3,7 +3,7 @@
   <img src="assets/stream-light.svg" alt="Parallel lines parting around three stones" width="100%">
 </picture>
 
-BSc student in Artificial Intelligence at the University of A Coruña (UDC).
+Studying Artificial Intelligence at UDC · Systems & Networking (ASIR).
 
 - **[arteria](https://github.com/regueiroangel/arteria)** — JSON-to-MP4 motion graphics renderer
 - **[fleam](https://github.com/regueiroangel/fleam)** — fast SVG optimizer (CLI & WebAssembly)
